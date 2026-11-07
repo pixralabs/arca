@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Soft studio drop shadow so glass pops on both dark & light surfaces -->
+    <filter id="glassShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.44"/>
+    </filter>
+
+    <!-- Warm champagne-gold ambient glow for keyhole & lower-right glass refraction -->
+    <filter id="goldGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Cylindrical 3D frosted glass gradient for shackle -->
+    <linearGradient id="shackleBase" x1="150" y1="60" x2="360" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="38%" stop-color="#E5E9F0" stop-opacity="0.90"/>
+      <stop offset="76%" stop-color="#BAC4D2" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#D8CFC0" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Shackle specular rim highlight -->
+    <linearGradient id="shackleRim" x1="160" y1="54" x2="355" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- 3D domed frosted pearl-crystal body gradient -->
+    <radialGradient id="bodyDome" cx="38%" cy="22%" r="78%" fx="34%" fy="18%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="42%" stop-color="#ECEFF4" stop-opacity="0.94"/>
+      <stop offset="76%" stop-color="#C8D0DC" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#B5BECD" stop-opacity="0.92"/>
+    </radialGradient>
+
+    <!-- Subtle warm champagne-gold bottom-right glass refraction overlay -->
+    <radialGradient id="bodyGoldRefract" cx="82%" cy="84%" r="58%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#F5B942" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Top-edge crystal bevel stroke -->
+    <linearGradient id="bodyRim" x1="120" y1="216" x2="392" y2="466" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="72%" stop-color="#E2E8F0" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Top specular glass dome sheen -->
+    <linearGradient id="topSheen" x1="256" y1="218" x2="256" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Keyhole champagne-gold inner rim -->
+    <linearGradient id="keyholeRim" x1="230" y1="286" x2="285" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#F5B942" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Clip for inner body overlays -->
+    <clipPath id="bodyClip">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M 136 216 L 376 216 Q 406 216 406 246 L 406 322 A 150 150 0 0 1 106 322 L 106 246 Q 106 216 136 216 Z M 256 286 A 30 30 0 0 1 273 340.5 L 281 384 Q 282.5 394 272 394 L 240 394 Q 229.5 394 231 384 L 239 340.5 A 30 30 0 0 1 256 286 Z"/>
+    </clipPath>
+  </defs>
+
+  <g transform="translate(256, 250.0) scale(1.13) translate(-256, -264.125)">
+  <g filter="url(#glassShadow)">
+    <!-- 1. 3D Frosted Glass Shackle -->
+    <path
+      d="M 148 224 L 148 164 A 108 108 0 0 1 364 164 L 364 224 L 316 224 L 316 164 A 60 60 0 0 0 196 164 L 196 224 Z"
+      fill="url(#shackleBase)"
+      stroke="url(#shackleRim)"
+      stroke-width="3.5"
+      stroke-linejoin="round"
+    />
+    <!-- Subtle inner specular arc on top of shackle -->
+    <path
+      d="M 176 154 A 82 82 0 0 1 334 146"
+      stroke="#FFFFFF"
+      stroke-opacity="0.65"
+      stroke-width="8"
+      stroke-linecap="round"
+      fill="none"
+    />
+
+    <!-- 2. 3D Frosted Pearl-Crystal U-Shaped Lock Body (true transparent keyhole cutout) -->
+    <path
+      d="M 136 216 L 376 216 Q 406 216 406 246 L 406 322 A 150 150 0 0 1 106 322 L 106 246 Q 106 216 136 216 Z M 256 286 A 30 30 0 0 1 273 340.5 L 281 384 Q 282.5 394 272 394 L 240 394 Q 229.5 394 231 384 L 239 340.5 A 30 30 0 0 1 256 286 Z"
+      fill="url(#bodyDome)"
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+    />
+
+    <!-- Soft top glass sheen + warm champagne-gold bottom-right refraction clipped cleanly inside body -->
+    <g clip-path="url(#bodyClip)">
+      <ellipse cx="256" cy="240" rx="158" ry="88" fill="url(#topSheen)"/>
+      <rect x="100" y="210" width="312" height="270" fill="url(#bodyGoldRefract)"/>
+    </g>
+
+    <!-- Crisp outer 3D crystal bevel rim -->
+    <path
+      d="M 136 216 L 376 216 Q 406 216 406 246 L 406 322 A 150 150 0 0 1 106 322 L 106 246 Q 106 216 136 216 Z"
+      stroke="url(#bodyRim)"
+      stroke-width="4"
+      fill="none"
+    />
+
+    <!-- Luminous champagne-gold inner bevel kiss around the keyhole cutout -->
+    <path
+      d="M 256 286 A 30 30 0 0 1 273 340.5 L 281 384 Q 282.5 394 272 394 L 240 394 Q 229.5 394 231 384 L 239 340.5 A 30 30 0 0 1 256 286 Z"
+      stroke="url(#keyholeRim)"
+      stroke-width="4"
+      fill="none"
+      filter="url(#goldGlow)"
+    />
+  </g>
+  </g>
+</svg>
