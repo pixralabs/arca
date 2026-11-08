@@ -4,19 +4,16 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- 1. Rounded U-Shackle -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="5.4"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M 42.519,52.649 V 42.857 C 42.519,36.144 47.66,30.701 54,30.701 C 60.34,30.701 65.481,36.144 65.481,42.857 V 52.649" />
+    <group
+        android:translateX="22"
+        android:translateY="21.125"
+        android:scaleX="0.125"
+        android:scaleY="0.125">
 
-    <!-- 2. Padlock Body with Keyhole Cutout (EvenOdd) -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:fillType="evenOdd"
-        android:pathData="
-            M 48.429,48.597 H 59.571 A 15.701,15.701 0 0,1 75.273,64.299 A 15.701,15.701 0 0,1 59.571,80 H 48.429 A 15.701,15.701 0 0,1 32.727,64.299 A 15.701,15.701 0 0,1 48.429,48.597 Z
-            M 55.572,64.596 A 2.95,2.95 0 1,0 52.428,64.596 L 51.805,69.026 C 51.67,69.904 52.312,70.63 53.19,70.63 H 54.81 C 55.688,70.63 56.33,69.904 56.195,69.026 L 55.572,64.596 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M 146 218 L 146 164 A 110 110 0 0 1 366 164 L 366 218 L 376 218 Q 406 218 406 248 L 406 322 A 150 150 0 0 1 106 322 L 106 248 Q 106 218 136 218 Z M 194 218 L 318 218 L 318 164 A 62 62 0 0 0 194 164 Z M 256 286 A 30 30 0 0 1 273 340.5 L 281 384 Q 282.5 394 272 394 L 240 394 Q 229.5 394 231 384 L 239 340.5 A 30 30 0 0 1 256 286 Z" />
+
+    </group>
 </vector>

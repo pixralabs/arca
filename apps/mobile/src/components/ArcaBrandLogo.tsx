@@ -1,8 +1,8 @@
 /**
  * @file apps/mobile/src/components/ArcaBrandLogo.tsx
- * @description Official Arca 3D Realistic Padlock Brand Component.
- * Uses the clean isolated 3D metallic padlock from `icon_transparent.png`
- * with seamless alpha transparency, smooth lighting highlights, and keyhole cutout.
+ * @description Official Arca 3D Frosted Glass Padlock Brand Component.
+ * Uses the clean isolated 3D frosted glass padlock from `icon_transparent.png`
+ * with seamless alpha transparency, warm gold rim highlights, and keyhole cutout.
  */
 
 import React from 'react';
